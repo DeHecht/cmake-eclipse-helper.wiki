@@ -37,4 +37,4 @@ As shown in the screen-shot below CMake has been executed and the project can no
 
 ![ImportDone](https://github.com/USESystemEngineeringBV/cmake-eclipse-helper/blob/master/resources/screenshots/Import4.png)
 
-That's it basically.
+That's it basically. You may notice that a small icon has been added at the project. This shows that the plugin has been enabled for this project.
