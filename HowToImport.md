@@ -16,25 +16,25 @@ Open File -> Import and select "Git" -> Projects from Git and navigate to the lo
 ## Step 3: Import as general project
 You should now see the following:
 
-![FirstImportScreen](https://github.com/USESystemEngineeringBV/cmake-eclipse-helper/blob/master/resources/screenshots/Import1.png)
+![FirstImportScreen](https://github.com/DeHecht/cmake-eclipse-helper/blob/master/resources/screenshots/Import1.png)
 
 Just select the option "Import as general project" and click on next.
 
 ## Step 4: Finish Import Wizard
 You should now see the following:
 
-![LastImportScreen](https://github.com/USESystemEngineeringBV/cmake-eclipse-helper/blob/master/resources/screenshots/Import2.png)
+![LastImportScreen](https://github.com/DeHecht/cmake-eclipse-helper/blob/master/resources/screenshots/Import2.png)
 
 Just click on "Finish".
 
 ## Step 5: Setup the Project
 
 Now right-click on the project to open the context menu and select "CMake"->"Setup" (as shown below)
-![ContextMenuSetup](https://github.com/USESystemEngineeringBV/cmake-eclipse-helper/blob/master/resources/screenshots/Import3.png)
+![ContextMenuSetup](https://github.com/DeHecht/cmake-eclipse-helper/blob/master/resources/screenshots/Import3.png)
 
 ## Step 6: Project is ready to go
 As shown in the screen-shot below CMake has been executed and the project can now be built within eclipse.
 
-![ImportDone](https://github.com/USESystemEngineeringBV/cmake-eclipse-helper/blob/master/resources/screenshots/Import4.png)
+![ImportDone](https://github.com/DeHecht/cmake-eclipse-helper/blob/master/resources/screenshots/Import4.png)
 
 That's it basically. You may notice that a small icon has been added at the project. This shows that the plugin has been enabled for this project.
