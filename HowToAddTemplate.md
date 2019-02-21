@@ -1,6 +1,6 @@
 # How to add project templates
 The plugin initially does not contain any pre-defined templates.
-![Empty Wizard](https://github.com/USESystemEngineeringBV/cmake-eclipse-helper/blob/master/resources/screenshots/EmptyTemplateWizard.png) 
+![Empty Wizard](https://github.com/DeHecht/cmake-eclipse-helper/blob/master/resources/screenshots/EmptyTemplateWizard.png) 
 
 __NOTE:__ There are multiple eclipse plugins for CMake available to ensure that there will be no name clashes for the new project categories, we used __USE Technologies__ as the category name. You will find the wizard there.
 
@@ -8,7 +8,7 @@ In most cases this is also not required as nearly all [[cmake project can be imp
 
 Just setup some files in a directory like the following:
 
-![Sample Templates Directory](https://github.com/USESystemEngineeringBV/cmake-eclipse-helper/blob/master/resources/screenshots/templates_directory.png) 
+![Sample Templates Directory](https://github.com/DeHecht/cmake-eclipse-helper/blob/master/resources/screenshots/templates_directory.png) 
 
 The txt files describe the content and the according zip file to extract in the new project.
 
@@ -26,6 +26,6 @@ These patterns will be performed on file-names and file content, so most scenari
 
 For the example above the wizard should now looks like the following:
 
-![Empty Wizard](https://github.com/USESystemEngineeringBV/cmake-eclipse-helper/blob/master/resources/screenshots/TemplateWizard.png) 
+![Empty Wizard](https://github.com/DeHecht/cmake-eclipse-helper/blob/master/resources/screenshots/TemplateWizard.png) 
 
 Thus you can now create projects using the CMake Wizard.
